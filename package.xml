@@ -11,8 +11,17 @@
         <name>ActionLinkGroupTemplate</name>
     </types>
     <types>
+        <members>dfdf_76e44b2e_064c_11f1_bd87_17de50419c63</members>
+        <members>newharshit_a056458a_858c_11f1_bb42_e98d30fe0ea3</members>
+        <name>ActionPlanTemplate</name>
+    </types>
+    <types>
         <members>Test_SnapShot</members>
         <name>AnalyticSnapshot</name>
+    </types>
+    <types>
+        <members>QAPath</members>
+        <name>AnimationRule</name>
     </types>
     <types>
         <members>A</members>
