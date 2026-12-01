@@ -11,6 +11,10 @@
         <name>ActionLinkGroupTemplate</name>
     </types>
     <types>
+        <members>Test_SnapShot</members>
+        <name>AnalyticSnapshot</name>
+    </types>
+    <types>
         <members>A</members>
         <members>A0</members>
         <members>A00</members>
